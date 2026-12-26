@@ -1,6 +1,6 @@
 ## Olá, Mundo
 
-Apenas Um jovem Entusiasta Apaixonado Por Maquinas...
+Apenas um jovem entusiasta apaixonado por maquinas...
 
 <!--
 
